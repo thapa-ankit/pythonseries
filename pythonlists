@@ -1,0 +1,10 @@
+#USED TO STORE MULTIPLE ITEMS IN A VARIABLE
+plist = [1,2,3]
+#printing the tuple
+print(plist)
+
+
+#list of strings
+
+plist=["val1", "val2", "val3"]
+print(plist)
